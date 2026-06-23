@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Fortune Master</title>
+    <link rel="stylesheet" href="static/style.css">
+</head>
+<body>
+    <main class="page-shell">
+        <section class="app-panel">
+            <div class="brand-row">
+                <div class="logo-mark">AF</div>
+                <div>
+                    <p class="eyebrow">Mystical mock intelligence</p>
+                    <h1>AI Fortune Master</h1>
+                </div>
+            </div>
+
+            <p class="disclaimer">本结果仅供娱乐与自我反思，不构成任何专业建议。</p>
+
+            <form class="fortune-form" id="fortuneForm">
+                <div class="form-grid">
+                    <label>
+                        Name
+                        <input type="text" name="name" placeholder="Your cosmic name" required>
+                    </label>
+
+                    <label>
+                        Gender <span class="optional">optional</span>
+                        <select name="gender">
+                            <option value="">Prefer not to say</option>
+                            <option value="Female">Female</option>
+                            <option value="Male">Male</option>
+                            <option value="Non-binary">Non-binary</option>
+                            <option value="Another identity">Another identity</option>
+                        </select>
+                    </label>
+
+                    <label>
+                        Birth year
+                        <input type="number" name="birth_year" min="1900" max="2100" value="2000" required>
+                    </label>
+
+                    <label>
+                        Birth month
+                        <input type="number" name="birth_month" min="1" max="12" value="1" required>
+                    </label>
+
+                    <label>
+                        Birth day
+                        <input type="number" name="birth_day" min="1" max="31" value="1" required>
+                    </label>
+
+                    <label>
+                        Birth hour
+                        <input type="number" name="birth_hour" min="0" max="23" value="12" required>
+                    </label>
+
+                    <label class="wide-field">
+                        Birthplace / city
+                        <input type="text" name="birthplace" placeholder="Shanghai, New York, Moon Base..." required>
+                    </label>
+                </div>
+
+                <fieldset class="report-picker">
+                    <legend>Choose your fortune report</legend>
+                    <div class="checkbox-grid" id="reportPicker"></div>
+                    <p class="form-note" id="formNote">Pick at least one section to generate a reflective entertainment report.</p>
+                </fieldset>
+
+                <button class="primary-button" type="submit">Generate my fortune</button>
+            </form>
+        </section>
+    </main>
+
+    <script src="static/script.js"></script>
+</body>
+</html>
